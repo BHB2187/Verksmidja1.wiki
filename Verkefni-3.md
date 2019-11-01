@@ -1,5 +1,17 @@
 # Verkefni 3
 
-## Verkefni 3.1
+## Verkefni 3.1 Arduino hulstur
+#### Tilgangur
+Hulstrið ver arduinoið og þá þarf þú ekki að geyma það í arduino kassanum. 
+
+#### Helstu atriði
+Þegar ég bjó til hulstrið mitt þá þurfti ég að passa að það væri nokkur göt til þess að ég gæti notað arduinoið á meðan það var í hulstrinu.
+
+#### Verkferlið
+Ég notaði Tinkercad til þess að búa til hulstrið til þess að geta 3D prentað það. Ég byrjaði á því að ná í eftirlíkingu af arduinoinu í Tinkercad og síðan bjó ég til box(Hulstur) í kringum það. Síðan gerði ég nokkur göt í boxið til þess að ég gæti tengt arduinoið á meðan það væri í boxinu. Ég bjó síðan til lok á boxið til þess að ég gæti tekið arduinoið úr boxinu og aftur í það að vild. Ég gerði síðan nokkur göt í lokið til þess að geta tengt í arduinoið. Þegar ég var búinn að búa til hulstrið þá senti ég það á kennarann(Emil Gaut Emilsson) via email og hann lét síðan 3D prenta hulstrið.
+
+#### Tenglar
+https://www.tinkercad.com/things/9wSUQPsNasF-incredible-amberis/edit
+
 
 ## Verkefni 3.2
