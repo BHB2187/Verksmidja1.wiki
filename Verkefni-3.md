@@ -8,10 +8,18 @@ Hulstrið ver arduinoið og þá þarf þú ekki að geyma það í arduino kass
 Þegar ég bjó til hulstrið mitt þá þurfti ég að passa að það væri nokkur göt til þess að ég gæti notað arduinoið á meðan það var í hulstrinu.
 
 #### Verkferlið
-Ég notaði Tinkercad til þess að búa til hulstrið til þess að geta 3D prentað það. Ég byrjaði á því að ná í eftirlíkingu af arduinoinu í Tinkercad og síðan bjó ég til box(Hulstur) í kringum það. Síðan gerði ég nokkur göt í boxið til þess að ég gæti tengt arduinoið á meðan það væri í boxinu. Ég bjó síðan til lok á boxið til þess að ég gæti tekið arduinoið úr boxinu og aftur í það að vild. Ég gerði síðan nokkur göt í lokið til þess að geta tengt í arduinoið. Þegar ég var búinn að búa til hulstrið þá senti ég það á kennarann(Emil Gaut Emilsson) via email og hann lét síðan 3D prenta hulstrið.
+Ég notaði Tinkercad til þess að búa til hulstrið til þess að geta 3D prentað það. Ég byrjaði á því að ná í eftirlíkingu af arduinoinu í Tinkercad og síðan bjó ég til box(Hulstur) í kringum það. Síðan gerði ég nokkur göt í boxið til þess að ég gæti tengt arduinoið á meðan það væri í boxinu. Ég bjó síðan til lok á boxið til þess að ég gæti tekið arduinoið úr boxinu og aftur í það að vild. Ég gerði síðan nokkur göt í lokið til þess að geta tengt í arduinoið. Þegar ég var búinn að búa til hulstrið þá lét ég 3D prenta hulstrið.
 
 #### Tenglar
 https://www.tinkercad.com/things/9wSUQPsNasF-incredible-amberis/edit
 
 
-## Verkefni 3.2
+## Verkefni 3.2 Geymslukassi
+#### Tilgangur
+Geymslukassinn er til þess að geyma arduinoið og kannski breadboardið líka, getur líka verið notað sem einhvers konar hulstur til þess að verja arduinoið.
+
+#### Verkferli
+Við byrjuðum að nota extension að nafni Tabbed Box Maker. Síðan skreyttum við kassann með til dæmis nafni. Síðan vistaði ég teikninguna mína í pdf skjali og lét 3D prenta það. 
+
+
+
