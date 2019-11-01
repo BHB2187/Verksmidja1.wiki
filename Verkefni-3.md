@@ -2,7 +2,7 @@
 
 ## Verkefni 3.1 Arduino hulstur
 #### Tilgangur
-Hulstrið ver arduinoið og þá þarf þú ekki að geyma það í arduino kassanum. 
+Hulstrið ver arduinoið og þá þarft þú ekki að geyma það í arduino kassanum. 
 
 #### Helstu atriði
 Þegar ég bjó til hulstrið mitt þá þurfti ég að passa að það væri nokkur göt til þess að ég gæti notað arduinoið á meðan það var í hulstrinu.
