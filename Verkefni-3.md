@@ -10,6 +10,8 @@ Hulstrið ver arduinoið og þá þarft þú ekki að geyma það í arduino kas
 #### Verkferlið
 Ég notaði Tinkercad til þess að búa til hulstrið til þess að geta 3D prentað það. Ég byrjaði á því að ná í eftirlíkingu af arduinoinu í Tinkercad og síðan bjó ég til box(Hulstur) í kringum það. Síðan gerði ég nokkur göt í boxið til þess að ég gæti tengt arduinoið á meðan það væri í boxinu. Ég bjó síðan til lok á boxið til þess að ég gæti tekið arduinoið úr boxinu og aftur í það að vild. Ég gerði síðan nokkur göt í lokið til þess að geta tengt í arduinoið. Þegar ég var búinn að búa til hulstrið þá lét ég 3D prenta hulstrið.
 
+![image](https://user-images.githubusercontent.com/54663622/68303864-9a30a980-009c-11ea-939b-b873db50e31a.png)
+
 #### Tenglar
 https://www.tinkercad.com/things/9wSUQPsNasF-incredible-amberis/edit
 
