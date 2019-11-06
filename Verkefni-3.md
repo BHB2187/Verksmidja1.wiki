@@ -14,6 +14,8 @@ Hulstrið ver arduinoið og þá þarft þú ekki að geyma það í arduino kas
 
 ![lokið](https://user-images.githubusercontent.com/54663622/68305205-293ec100-009f-11ea-8ec7-2b778c68a58b.png)
 
+![20191101_111108](https://user-images.githubusercontent.com/54663622/68305472-a5390900-009f-11ea-8d31-4a83551c6efc.jpg)
+
 #### Tenglar
 https://www.tinkercad.com/things/9wSUQPsNasF-incredible-amberis/edit
 
