@@ -29,6 +29,8 @@ Geymslukassinn er til þess að geyma arduinoið og kannski breadboardið líka,
 #### Verkferli
 Við byrjuðum að nota extension að nafni Tabbed Box Maker. Síðan skreyttum við kassann með til dæmis nafni. Síðan vistaði ég teikninguna mína í pdf skjali og lét 3D prenta það. 
 
+![Svg mynd af geymslukassa](https://github.com/BHB2187/Verksmidja1/raw/master/VerkGeymslukassisvg.svg)
+
 #### Tenglar
 https://github.com/BHB2187/Verksmidja1/blob/master/drawing2.pdf
 
