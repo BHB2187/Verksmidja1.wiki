@@ -19,6 +19,8 @@ Hulstrið ver arduinoið og þá þarft þú ekki að geyma það í arduino kas
 #### Tenglar
 https://www.tinkercad.com/things/9wSUQPsNasF-incredible-amberis/edit
 
+https://github.com/BHB2187/Verksmidja1/blob/master/3Darduinohulstur.stl
+
 
 ## Verkefni 3.2 Geymslukassi
 #### Tilgangur
