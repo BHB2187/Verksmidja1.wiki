@@ -35,6 +35,9 @@ Við byrjuðum að nota extension að nafni Tabbed Box Maker. Síðan skreyttum 
 
 ![20191115_105559](https://user-images.githubusercontent.com/54663622/68938845-1c088d00-0797-11ea-8c01-a0fa05ee5a4d.jpg)
 
+![20191115_105507](https://user-images.githubusercontent.com/54663622/68938893-317db700-0797-11ea-9063-2266cb8576c8.jpg)
+
+
 
 
 #### Tenglar
