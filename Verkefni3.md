@@ -31,6 +31,9 @@ Við byrjuðum að nota extension að nafni Tabbed Box Maker. Síðan skreyttum 
 
 ![Svg mynd af geymslukassa](https://github.com/BHB2187/Verksmidja1/raw/master/VerkGeymslukassisvg.svg)
 
+![20191115_105503](https://user-images.githubusercontent.com/54663622/68938769-eb285800-0796-11ea-88e1-6e3e4dd15d77.jpg)
+
+
 #### Tenglar
 https://github.com/BHB2187/Verksmidja1/blob/master/drawing2.pdf
 
