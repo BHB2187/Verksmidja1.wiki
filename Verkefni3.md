@@ -33,6 +33,9 @@ Við byrjuðum að nota extension að nafni Tabbed Box Maker. Síðan skreyttum 
 
 ![20191115_105503](https://user-images.githubusercontent.com/54663622/68938769-eb285800-0796-11ea-88e1-6e3e4dd15d77.jpg)
 
+![20191115_105559](https://user-images.githubusercontent.com/54663622/68938845-1c088d00-0797-11ea-8c01-a0fa05ee5a4d.jpg)
+
+
 
 #### Tenglar
 https://github.com/BHB2187/Verksmidja1/blob/master/drawing2.pdf
