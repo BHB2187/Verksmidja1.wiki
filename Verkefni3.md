@@ -37,6 +37,9 @@ Við byrjuðum að nota extension að nafni Tabbed Box Maker. Síðan skreyttum 
 
 ![20191115_105507](https://user-images.githubusercontent.com/54663622/68938893-317db700-0797-11ea-9063-2266cb8576c8.jpg)
 
+![20191115_105604](https://user-images.githubusercontent.com/54663622/68938935-49553b00-0797-11ea-9281-a0aaad610be7.jpg)
+
+
 
 
 
