@@ -2,7 +2,8 @@
 ### 5.1 Pushbutton (Digital Input)
 #### i: Þá er ljósið alltaf kveikt þá að þú ýtir á takkan
 #### ii: Til þess að hann virki
-#### iii:int buttonState = 0;
+#### iii:
+int buttonState = 0;
 
 void setup()
 {
