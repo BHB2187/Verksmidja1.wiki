@@ -1,6 +1,6 @@
 # Verkefni 5
 ### 5.1 Pushbutton (Digital Input)
-#### i: 
+#### i: Þá er ljósið alltaf kveikt þá að þú ýtir á takkan
 #### ii: Til þess að hann virki
 #### iii:int buttonState = 0;
 
