@@ -30,3 +30,9 @@ https://github.com/BHB2187/Verksmidja1/tree/master/Arduino
 https://github.com/BHB2187/Verksmidja1/blob/master/20191122_112910_1_1.mp4
 
 ### 5.2 Potentiometer (Analog input)
+#### i: 
+Microcontrollers eru færir um að greina tvöfald merki: er ýtt á hnappinn eða ekki? Þetta eru digital merki. Þegar örstýring er knúin frá fimm volt, þá skilur hún núll volt (0V) sem tvískiptur 0 og fimm volt (5V) sem tvöfaldur 1. Heimurinn er þó ekki svo einfaldur og finnst gaman að nota gráa lit. Hvað ef merkið er 2,72V? Er það núll eða eitt? Við þurfum oft að mæla merki sem eru mismunandi; þetta eru kölluð analog merki. 5V analog skynjari getur sent frá sér 0,01V eða 4,99V eða allt þar á milli. Sem betur fer hafa næstum allir örstýringar tæki innbyggt í þau sem gerir okkur kleift að breyta þessum spennum í gildi sem við getum notað í forriti til að taka ákvörðun. Það er verið að vinna með Analog In A0 og Digital (PWM-) 13.
+
+#### ii ?
+
+### 5.3 Using the serial monitor
