@@ -28,3 +28,5 @@ void loop()
 https://github.com/BHB2187/Verksmidja1/tree/master/Arduino
 
 https://github.com/BHB2187/Verksmidja1/blob/master/20191122_112910_1_1.mp4
+
+### 5.2 Potentiometer (Analog input)
