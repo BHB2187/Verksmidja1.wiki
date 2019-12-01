@@ -1,7 +1,9 @@
 # Verkefni 5
 ### 5.1 Pushbutton (Digital Input)
-#### i: Þá er ljósið alltaf kveikt þá að þú ýtir á takkan
-#### ii: Til þess að hann virki
+#### i: 
+Þá er ljósið alltaf kveikt þá að þú ýtir á takkan
+#### ii: 
+Til þess að hann virki
 #### iii:
 int buttonState = 0;
 
@@ -36,4 +38,80 @@ Microcontrollers eru færir um að greina tvöfald merki: er ýtt á hnappinn e�
 #### ii ?
 
 ### 5.3 Using the serial monitor
-#### i: Stillir gagnahraðann í bitum á sekúndu (baud) fyrir gagnaflutning. Til að eiga samskipti við Serial Monitor skaltu gæta þess að nota eitt af baudhraðunum sem taldir eru upp í valmyndinni neðst í hægra horninu á skjánum. Þú getur samt tilgreint aðra tíðni - til dæmis til að hafa samskipti yfir pinna 0 og 1 við íhlut sem krefst ákveðins baudhraða. Ef ég breyti því þá breytist hversu hratt talan 266 birtist á skjáinn.
+#### i: 
+Stillir gagnahraðann í bitum á sekúndu (baud) fyrir gagnaflutning. Til að eiga samskipti við Serial Monitor skaltu gæta þess að nota eitt af baudhraðunum sem taldir eru upp í valmyndinni neðst í hægra horninu á skjánum. Þú getur samt tilgreint aðra tíðni - til dæmis til að hafa samskipti yfir pinna 0 og 1 við íhlut sem krefst ákveðins baudhraða. Ef ég breyti því þá breytist hversu hratt talan 266 birtist á skjáinn.
+
+### 5.4 Photoresistor (Analog Input)
+#### i: 
+Við viljum skrifa til LED með töluna á milli 0 (slökkt) og 255 (full birta), við munum nota „map“ blokkina til að gera nokkurn kross margföldun fyrir okkur. Afhverju þarf úttakið í analogWrite að vera á bilinu 0-255? Því annars virkar það ekki. 
+
+### 5.5 Ultrasonic Distance Sensor
+#### i:
+int distanceThreshold = 0;
+
+int cm = 0;
+
+long readUltrasonicDistance(int triggerPin, int echoPin)
+{
+  pinMode(triggerPin, OUTPUT);  // Clear the trigger
+  digitalWrite(triggerPin, LOW);
+  delayMicroseconds(2);
+  // Sets the trigger pin to HIGH state for 10 microseconds
+  digitalWrite(triggerPin, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(triggerPin, LOW);
+  pinMode(echoPin, INPUT);
+  // Reads the echo pin, and returns the sound wave travel time in microseconds
+  return pulseIn(echoPin, HIGH);
+}
+
+void setup()
+{
+  Serial.begin(9600);
+
+  pinMode(2, OUTPUT);
+  pinMode(3, OUTPUT);
+  pinMode(4, OUTPUT);
+}
+
+void loop()
+{
+  // set threshold distance to activate LEDs
+  distanceThreshold = 350;
+  // measure the ping time in cm
+  cm = 0.01723 * readUltrasonicDistance(7, 6);
+  // convert to inches by dividing by 2.5 
+  Serial.print(cm);
+  Serial.print("cm, ");
+  Serial.println("in");
+  if (cm > distanceThreshold) {
+    digitalWrite(2, LOW);
+    digitalWrite(3, LOW);
+    digitalWrite(4, LOW);
+  }
+  if (cm <= distanceThreshold && cm > distanceThreshold - 100) {
+    digitalWrite(2, HIGH);
+    digitalWrite(3, LOW);
+    digitalWrite(4, LOW);
+  }
+  if (cm <= distanceThreshold - 100 && cm > distanceThreshold - 250) {
+    digitalWrite(2, HIGH);
+    digitalWrite(3, HIGH);
+    digitalWrite(4, LOW);
+  }
+  if (cm <= distanceThreshold - 250 && cm > distanceThreshold - 350) {
+    digitalWrite(2, HIGH);
+    digitalWrite(3, HIGH);
+    digitalWrite(4, HIGH);
+  }
+  if (cm <= distanceThreshold - 350) {
+    digitalWrite(2, HIGH);
+    digitalWrite(3, HIGH);
+    digitalWrite(4, HIGH);
+  }
+  delay(100); // Wait for 100 millisecond(s)
+}
+#### ii: 
+Segir hversu lengi það á að bíða.
+
+### 5.6 Project 5: Mood Cue (servo motor)
