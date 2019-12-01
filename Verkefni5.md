@@ -36,3 +36,4 @@ Microcontrollers eru færir um að greina tvöfald merki: er ýtt á hnappinn e�
 #### ii ?
 
 ### 5.3 Using the serial monitor
+#### i: Stillir gagnahraðann í bitum á sekúndu (baud) fyrir gagnaflutning. Til að eiga samskipti við Serial Monitor skaltu gæta þess að nota eitt af baudhraðunum sem taldir eru upp í valmyndinni neðst í hægra horninu á skjánum. Þú getur samt tilgreint aðra tíðni - til dæmis til að hafa samskipti yfir pinna 0 og 1 við íhlut sem krefst ákveðins baudhraða. Ef ég breyti því þá breytist hversu hratt talan 266 birtist á skjáinn.
