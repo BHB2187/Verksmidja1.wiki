@@ -35,7 +35,7 @@ https://github.com/BHB2187/Verksmidja1/blob/master/20191122_112910_1_1.mp4
 #### i: 
 Microcontrollers eru færir um að greina tvöfald merki: er ýtt á hnappinn eða ekki? Þetta eru digital merki. Þegar örstýring er knúin frá fimm volt, þá skilur hún núll volt (0V) sem tvískiptur 0 og fimm volt (5V) sem tvöfaldur 1. Heimurinn er þó ekki svo einfaldur og finnst gaman að nota gráa lit. Hvað ef merkið er 2,72V? Er það núll eða eitt? Við þurfum oft að mæla merki sem eru mismunandi; þetta eru kölluð analog merki. 5V analog skynjari getur sent frá sér 0,01V eða 4,99V eða allt þar á milli. Sem betur fer hafa næstum allir örstýringar tæki innbyggt í þau sem gerir okkur kleift að breyta þessum spennum í gildi sem við getum notað í forriti til að taka ákvörðun. Það er verið að vinna með Analog In A0 og Digital (PWM-) 13.
 
-#### ii ?
+#### ii Þá virkar það ekki
 
 ### 5.3 Using the serial monitor
 #### i: 
@@ -115,3 +115,59 @@ void loop()
 Segir hversu lengi það á að bíða.
 
 ### 5.6 Project 5: Mood Cue (servo motor)
+#### i: 
+Á endanum geyma þéttur hleðslu. Það er margt sem þú gerir með þétta.
+
+Þéttar fara vel í rafrænum síum - til að sía út tíðni sem þú vilt ekki.
+
+Low pass sía - lágar tíðnir birtast við framleiðsluna, háar tíðnir eru skornar út.
+
+Hápassasía - háar tíðnir birtast við framleiðsluna, lág tíðni er skorin út.
+
+Saman með spóluljósinu búa þeir til resonator hringrás sem getur skorið aðeins úr þröngu bili eða jafnvel magnað eina tíðni.
+
+Band-pass sía sem leyfir aðeins ákveðnum tíðnum að fara.
+
+Þétta eru oft notuð til að hjálpa til við að koma á stöðugleika í aflgjafa - þar sem þeir mynda shunt í AC en láta DC vera í friði, ef þú vilt stöðugt aflgjafa muntu líklega nota þétta til að slökkva á hávaða og skilja eftir góða stöðuga DC spennu við framleiðsluna .
+
+Tímabundin svörun RC hringrásar er einnig ótrúlega gagnleg fyrir tímasetningu.
+
+Tímabundin svörun RC hringrás
+
+Þar sem það tekur fyrirsjáanlegan tíma að ná tiltekinni spennu er hægt að nota það til að tímasetja rafræn skipti.
+
+
+Tíminn á og slökkt er stilltur af þéttinum og tveimur viðnámum í tímasetningarkerfinu sem sýnt er hér að ofan.
+
+Aftur, þar sem þeir geyma hleðslu, er hægt að nota þau sem hluta af kerfinu til að umbreyta AC í DC.
+
+Án þess að nota þéttarann, í stað þess að vera rippled DC, þá lítur það út eins og sinusbylgja með botnhlutann flett upp.
+
+
+Það er bara lítil sýnataka. Þeir gera ýmislegt, þar á meðal aðgreining og samþættingu (útreikningur aðgerða), aftengja hlutdrægar rafrásir, skipta spennufasa til að bæta upp afl og halda gjald fyrir tímabundna notkun.
+
+Og svo eru allir hlutirnir sem þú vilt ekki þétti fyrir, en verður að takast á við samt sem áður vegna þess að rafrýmd er líkamlegur hlutur, ekki eitthvað sem er aðeins til á tækjum sem tilgreina það. Eins og merkjatengsl, tala um viðbrögð við inntak og úttak, bæta við hávaða, vera viðkvæm fyrir hljóðeinangri osfrv.
+
+#### ii:
+Vegna þess að kerfin sem þau voru hönnuð til að breyta snúningshreyfingu í línulega, venjulega með svið sem er verulega minna en 180 gráður (líklega meira eins og 120 gráður).
+
+Næst vegna þess að stjórnkerfið fyrir PWM stöðu púls er ekki fær um að koma beiðnum yfir handahófskennt svið - verður að takmarka kortlagningu púlsbreiddar til stöðu og það er skynsamlega sett upp til að kortleggja eitthvað tengt gagnlegu sviðinu.
+
+Vegna þess að þessar takmarkanir eru í verki, er hægt að nota nokkuð venjulegan snúnings potentiometer á minna en 360 gráðu svið til að staðsetja skynjun.
+
+Í ljósi þess að gagnlegt svið er takmarkað og mögulega tiltölulega auðvelt fyrir skemmdir á skemmdum með ofsnúningi er gírkassinn venjulega smíðaður með vélrænni snúningsstoppi einhvers staðar utan venjulegs sjálfs snúnings.
+
+### 5.7 Project 6: Light Theremin (hátalari og ljósviðnám) 
+#### i:
+Með því að nota PWM er tímabil púlsanna stöðugt. Þú getur stjórnað því hvaða hlutfall af þeim tíma sem kvikmyndin er upp á móti niðri á hverju tímabili. Eins og þú komst að í Color Mixing Lamp verkefninu er þetta kallað duty cycle.
+
+#### ii:
+Sem eining bylgjutíðni er hertz jafnt og einn hringrás á sekúndu. Hertz er mikið notað í rannsóknum á rafsegulbylgjum og til lengdar rannsókn á málinu sjálfu, vegna þess að allt í alheiminum samanstendur af titrandi atómum. Það er líka algengt í rafmagnstækni, vegna þess að rafmagn er framleitt með snúnings hverfla sem skapa straum sem skiptir með föstri tíðni.
+
+Ef þú veist tíðni (f) og bylgjulengd (λ) bylgjulögunar, geturðu margfaldað þetta saman til að fá hraða bylgjunnar: f × λ = v. Þar af leiðandi geturðu fengið tíðnina ef þú veist hraða og bylgjulengd :f= λ/v
+
+Til að fá tíðni í hertz verður hraðinn að vera í „lengdareiningum“ á sekúndu og bylgjulengdina verður að mæla í sömu „lengdareiningum“. Til dæmis, ef hraðinn er mældur í m / s, verður að mæla bylgjulengdina í metrum.
+​	
+
+
+
