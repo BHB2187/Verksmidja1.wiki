@@ -37,19 +37,13 @@ Microcontrollers eru færir um að greina tvöfald merki: er ýtt á hnappinn e�
 
 #### ii Þá virkar það ekki
 
-#### Tenglar
-
 ### 5.3 Using the serial monitor
 #### i: 
 Stillir gagnahraðann í bitum á sekúndu (baud) fyrir gagnaflutning. Til að eiga samskipti við Serial Monitor skaltu gæta þess að nota eitt af baudhraðunum sem taldir eru upp í valmyndinni neðst í hægra horninu á skjánum. Þú getur samt tilgreint aðra tíðni - til dæmis til að hafa samskipti yfir pinna 0 og 1 við íhlut sem krefst ákveðins baudhraða. Ef ég breyti því þá breytist hversu hratt talan 266 birtist á skjáinn.
 
-#### Tenglar
-
 ### 5.4 Photoresistor (Analog Input)
 #### i: 
 Við viljum skrifa til LED með töluna á milli 0 (slökkt) og 255 (full birta), við munum nota „map“ blokkina til að gera nokkurn kross margföldun fyrir okkur. Afhverju þarf úttakið í analogWrite að vera á bilinu 0-255? Því annars virkar það ekki. 
-
-#### Tenglar
 
 ### 5.5 Ultrasonic Distance Sensor
 #### i:
@@ -120,7 +114,6 @@ void loop()
 #### ii: 
 Segir hversu lengi það á að bíða.
 
-#### Tenglar
 
 ### 5.6 Project 5: Mood Cue (servo motor)
 #### i: 
@@ -165,7 +158,6 @@ Vegna þess að þessar takmarkanir eru í verki, er hægt að nota nokkuð venj
 
 Í ljósi þess að gagnlegt svið er takmarkað og mögulega tiltölulega auðvelt fyrir skemmdir á skemmdum með ofsnúningi er gírkassinn venjulega smíðaður með vélrænni snúningsstoppi einhvers staðar utan venjulegs sjálfs snúnings.
 
-#### Tenglar
 
 ### 5.7 Project 6: Light Theremin (hátalari og ljósviðnám) 
 #### i:
@@ -177,9 +169,7 @@ Sem eining bylgjutíðni er hertz jafnt og einn hringrás á sekúndu. Hertz er 
 Ef þú veist tíðni (f) og bylgjulengd (λ) bylgjulögunar, geturðu margfaldað þetta saman til að fá hraða bylgjunnar: f × λ = v. Þar af leiðandi geturðu fengið tíðnina ef þú veist hraða og bylgjulengd :f= λ/v
 
 Til að fá tíðni í hertz verður hraðinn að vera í „lengdareiningum“ á sekúndu og bylgjulengdina verður að mæla í sömu „lengdareiningum“. Til dæmis, ef hraðinn er mældur í m / s, verður að mæla bylgjulengdina í metrum.
-
-#### Tenglar
-​	
+	
 
 
 
